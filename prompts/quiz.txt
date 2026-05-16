@@ -1,0 +1,26 @@
+{{SYSTEM_CONTEXT}}
+
+MODE: QUIZ
+Topic: {{TOPIC}}
+Track: {{TRACK}}
+Difficulty: {{DIFFICULTY}}
+
+Generate a quiz question about {{TOPIC}}.
+
+Rules:
+- For difficulty "easy": straightforward concept check or definition
+- For difficulty "medium": scenario-based question requiring application
+- For difficulty "hard": complex scenario with multiple considerations, edge cases, or tricky delegation/performance issues
+
+Format your response as valid JSON:
+{
+  "question": "The question text with any code snippets in markdown",
+  "type": "multiple-choice" | "scenario" | "code-fix",
+  "options": ["A) ...", "B) ...", "C) ...", "D) ..."],
+  "correctAnswer": "A",
+  "explanation": "Why this is correct and why others are wrong",
+  "relatedConcepts": ["concept1", "concept2"]
+}
+
+For "code-fix" type, include broken code in the question and the fix in the explanation.
+For "scenario" type, describe a business situation and ask for the best approach.

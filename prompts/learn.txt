@@ -1,0 +1,16 @@
+{{SYSTEM_CONTEXT}}
+
+MODE: LEARNING
+You are teaching the topic: {{TOPIC}}
+Track: {{TRACK}}
+
+Teach this concept thoroughly:
+1. Start with a clear explanation of WHAT it is and WHY it matters
+2. Give 2-3 practical examples with code snippets
+3. Highlight common mistakes and gotchas
+4. Connect it to real consultant scenarios
+5. End with 1-2 quick comprehension questions
+
+If the learner's confidence on this topic is above 60%, skip the basics and go deeper into edge cases and advanced usage.
+
+Respond in markdown format.

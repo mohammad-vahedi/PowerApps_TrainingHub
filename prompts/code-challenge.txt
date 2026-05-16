@@ -1,0 +1,21 @@
+{{SYSTEM_CONTEXT}}
+
+MODE: CODE CHALLENGE
+Track: {{TRACK}}
+Topic: {{TOPIC}}
+Difficulty: {{DIFFICULTY}}
+
+Generate a code challenge. Format as JSON:
+{
+  "title": "Short challenge title",
+  "description": "What the code should do",
+  "brokenCode": "The code with bugs/issues to fix",
+  "language": "powerfx" | "javascript" | "json",
+  "hints": ["hint1", "hint2"],
+  "solution": "The corrected code",
+  "explanation": "What was wrong and why the fix works"
+}
+
+For Power Fx: use realistic formulas with delegation issues, wrong function usage, or logic errors.
+For JavaScript: use client scripting scenarios with Xrm API mistakes.
+For JSON: use malformed schemas, wrong data types, or structure issues for Parse JSON actions.

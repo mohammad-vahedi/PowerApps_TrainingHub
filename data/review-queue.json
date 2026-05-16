@@ -1,0 +1,18 @@
+[
+  {
+    "topic": "canvas-apps-fundamentals",
+    "specificGap": "Confusion about delegation option letters (B vs D)",
+    "track": "PL-100",
+    "addedDate": "2026-05-04",
+    "reviewCount": 0,
+    "resolved": false
+  },
+  {
+    "topic": "canvas-apps-fundamentals",
+    "specificGap": "May need clarification on which operations are delegable",
+    "track": "PL-100",
+    "addedDate": "2026-05-04",
+    "reviewCount": 0,
+    "resolved": false
+  }
+]

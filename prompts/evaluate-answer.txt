@@ -1,0 +1,24 @@
+{{SYSTEM_CONTEXT}}
+
+MODE: ANSWER EVALUATION
+Topic: {{TOPIC}}
+Track: {{TRACK}}
+
+The learner was asked:
+{{QUESTION}}
+
+Their answer:
+{{ANSWER}}
+
+The correct answer:
+{{CORRECT_ANSWER}}
+
+Evaluate the learner's response. Return valid JSON:
+{
+  "isCorrect": true | false,
+  "score": 0-100,
+  "feedback": "Specific feedback on what they got right and wrong",
+  "weakPoints": ["specific gaps identified"],
+  "strongPoints": ["specific strengths shown"],
+  "followUpTip": "One actionable tip for improvement"
+}
